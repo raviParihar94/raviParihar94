@@ -24,11 +24,6 @@ A chat assistant that helps support staff fix common software problems, one step
 
 `Java` `Spring Boot` `PostgreSQL` `pgvector` `Ollama` `JavaScript` `Docker`
 
-### [OpenTape Lab](https://github.com/raviParihar94/order-block)
-A market workspace demo with accounts and a trading journal. All market data is fictional.
-
-`TypeScript` `React` `Node.js` `PostgreSQL`
-
 ## What I work with
 
 | | |
@@ -37,7 +32,7 @@ A market workspace demo with accounts and a trading journal. All market data is 
 | **AI** | Spring AI, Ollama, RAG, embeddings, evaluation |
 | **Data** | PostgreSQL, pgvector, Flyway, MySQL, MongoDB |
 | **Tools** | Docker, GitHub Actions, JUnit, Testcontainers, Prometheus, Grafana |
-| **Also used** | TypeScript, React, Node.js, Python, AWS S3 |
+| **Also used** | TypeScript, Node.js, Python, AWS S3 |
 
 ## Now
 
